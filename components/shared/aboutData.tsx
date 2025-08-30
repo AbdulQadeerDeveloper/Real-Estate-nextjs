@@ -15,7 +15,7 @@ export const aboutData: AboutType = {
     "Do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
   paragraph2:
     "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.",
-  imageurl: "/assets/about.56e92b20e762df2fa5de.jpg",
+  imageurl: "/assets/breadcrumb-bg.jpg",
   heading: "About Us",
   para: "About Us – Who We Are?",
 };

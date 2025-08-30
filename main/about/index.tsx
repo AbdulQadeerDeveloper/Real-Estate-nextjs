@@ -1,20 +1,15 @@
-import React from 'react'
-import Footer from "../../components/Footer"
-import Header from '@/components/Navbar'
-import AboutPage from '@/components/about'
-import DoYouHaveQuestions from '@/components/shared/doYouHaveQuestions'
-
+import React from "react";
+import Footer from "../../components/Footer";
+import Header from "@/components/Navbar";
+import AboutPage from "@/components/about";
+import DoYouHaveQuestions from "@/components/shared/doYouHaveQuestions";
 
 const About = () => {
   return (
     <>
-    <Header/>
-   <AboutPage/>
-   <DoYouHaveQuestions/>
-    <Footer/>
-  
+      <AboutPage />
     </>
-  )
-}
+  );
+};
 
-export default About
+export default About;
